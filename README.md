@@ -5,6 +5,12 @@ Angular-Kpax - AngularJS factory for Kpax
 
 This repo is for distribution on `bower`.
 
+## Recap (2014)
+
+- Built between April and May 2014: an AngularJS factory (`ngKpax`) that talks to a Kpax backend over socket.io, distributed on `bower`.
+- v0.0.1 to v0.0.7 added several fixes with three-way communication, requests with multiple callbacks, minified and combined builds with Gulp, and a configurable socket URL.
+- Status: unmaintained. The last code change was v0.0.7 on 2014-05-30; the only later commits are README edits on 2023-09-29. Depends on AngularJS 1.2 and socket.io-client 0.9. See [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Install
 
 Install with `bower`:
@@ -48,7 +54,7 @@ TODO
 ## Developing
 
 ```bash
-  $ sudo npm -g gulp bower
+  $ sudo npm install -g gulp bower
   $ bower install
   $ npm install
   $ gulp
